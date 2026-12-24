@@ -11,11 +11,10 @@ export interface Item {
 }
 
 @Component({
-  selector: 'app-card-list',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './card-list.component.html',
-  styleUrl: './card-list.component.css',
+    selector: 'app-card-list',
+    imports: [CommonModule],
+    templateUrl: './card-list.component.html',
+    styleUrl: './card-list.component.css'
 })
 export class CardListComponent implements OnInit {
   @Input() items: Item[] = [];

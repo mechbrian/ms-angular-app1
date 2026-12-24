@@ -17,11 +17,10 @@ export interface ProductFeatures {
 }
 
 @Component({
-  selector: 'app-product',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './product.component.html',
-  styleUrls: ['./product.component.css']
+    selector: 'app-product',
+    imports: [CommonModule],
+    templateUrl: './product.component.html',
+    styleUrls: ['./product.component.css']
 })
 
 export class ProductComponent implements OnInit {

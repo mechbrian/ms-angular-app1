@@ -15,11 +15,10 @@ export interface ServiceFeatures {
 }
 
 @Component({
-  selector: 'app-service',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './service.component.html',
-  styleUrl: './service.component.css',
+    selector: 'app-service',
+    imports: [CommonModule],
+    templateUrl: './service.component.html',
+    styleUrl: './service.component.css'
 })
 export class ServiceComponent implements OnInit {
   

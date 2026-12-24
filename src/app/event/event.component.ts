@@ -14,11 +14,10 @@ export interface Event {
 }
 
 @Component({
-  selector: 'app-event',
-  standalone: true,
-  imports: [RouterModule, CommonModule],
-  templateUrl: './event.component.html',
-  styleUrl: './event.component.css'
+    selector: 'app-event',
+    imports: [RouterModule, CommonModule],
+    templateUrl: './event.component.html',
+    styleUrl: './event.component.css'
 })
 
 export class EventComponent implements OnInit {

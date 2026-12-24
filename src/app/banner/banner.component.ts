@@ -6,11 +6,10 @@ interface BannerContent{
 }
 
 @Component({
-  selector: 'app-banner',
-  standalone: true,
-  imports: [],
-  templateUrl: './banner.component.html',
-  styleUrl: './banner.component.css'
+    selector: 'app-banner',
+    imports: [],
+    templateUrl: './banner.component.html',
+    styleUrl: './banner.component.css'
 })
 
 export class BannerComponent implements OnInit {

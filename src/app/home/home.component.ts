@@ -30,19 +30,18 @@ interface CardItem {
 }
 
 @Component({
-  selector: 'app-home',
-  standalone: true,
-  imports: [
-    CarouselComponent,
-    BannerComponent,
-    CardListComponent,
-    InstagramComponent,
-    CommonModule,
-    EventComponent,
-    RouterModule,
-  ],
-  templateUrl: './home.component.html',
-  styleUrl: './home.component.css',
+    selector: 'app-home',
+    imports: [
+        CarouselComponent,
+        BannerComponent,
+        CardListComponent,
+        InstagramComponent,
+        CommonModule,
+        EventComponent,
+        RouterModule,
+    ],
+    templateUrl: './home.component.html',
+    styleUrl: './home.component.css'
 })
 export class HomeComponent implements OnInit {
   events: Event[] = [];

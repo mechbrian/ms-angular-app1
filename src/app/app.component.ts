@@ -25,25 +25,24 @@ import { ProductComponent } from './product/product.component';
 // }
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [
-    RouterOutlet,
-    CommonModule,
-    NavbarComponent,
-    BannerComponent,
-    ProductInfoComponent,
-    TechnologyComponent,
-    SidebarComponent,
-    FooterComponent,
-    PersonalInfoComponent,
-    ServiceComponent,
-    HeaderComponent,
-    CarouselComponent,
-    ProductComponent,
-  ],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css',
+    selector: 'app-root',
+    imports: [
+        RouterOutlet,
+        CommonModule,
+        NavbarComponent,
+        BannerComponent,
+        ProductInfoComponent,
+        TechnologyComponent,
+        SidebarComponent,
+        FooterComponent,
+        PersonalInfoComponent,
+        ServiceComponent,
+        HeaderComponent,
+        CarouselComponent,
+        ProductComponent,
+    ],
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.css'
 })
 export class AppComponent {
   isHome = true;
