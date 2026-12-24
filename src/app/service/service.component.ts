@@ -1,5 +1,5 @@
-import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
+
 
 export interface Service {
   id: string;
@@ -15,11 +15,11 @@ export interface ServiceFeatures {
 }
 
 @Component({
-  selector: 'app-service',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './service.component.html',
-  styleUrl: './service.component.css',
+    selector: 'app-service',
+    imports: [],
+    templateUrl: './service.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './service.component.css'
 })
 export class ServiceComponent implements OnInit {
   

@@ -1,6 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 import { filter } from 'rxjs/operators';
 import { Router, NavigationEnd } from '@angular/router';
 
@@ -25,11 +25,9 @@ import { ProductComponent } from './product/product.component';
 // }
 
 @Component({
-  selector: 'app-root',
-  standalone: true,
-  imports: [
+    selector: 'app-root',
+    imports: [
     RouterOutlet,
-    CommonModule,
     NavbarComponent,
     BannerComponent,
     ProductInfoComponent,
@@ -40,10 +38,11 @@ import { ProductComponent } from './product/product.component';
     ServiceComponent,
     HeaderComponent,
     CarouselComponent,
-    ProductComponent,
-  ],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css',
+    ProductComponent
+],
+    templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './app.component.css'
 })
 export class AppComponent {
   isHome = true;

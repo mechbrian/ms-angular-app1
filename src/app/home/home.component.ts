@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { CarouselComponent } from '../carousel/carousel.component';
 import { BannerComponent } from '../banner/banner.component';
 import { CardListComponent } from '../card-list/card-list.component';
@@ -30,19 +30,19 @@ interface CardItem {
 }
 
 @Component({
-  selector: 'app-home',
-  standalone: true,
-  imports: [
-    CarouselComponent,
-    BannerComponent,
-    CardListComponent,
-    InstagramComponent,
-    CommonModule,
-    EventComponent,
-    RouterModule,
-  ],
-  templateUrl: './home.component.html',
-  styleUrl: './home.component.css',
+    selector: 'app-home',
+    imports: [
+        CarouselComponent,
+        BannerComponent,
+        CardListComponent,
+        InstagramComponent,
+        CommonModule,
+        EventComponent,
+        RouterModule,
+    ],
+    templateUrl: './home.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './home.component.css'
 })
 export class HomeComponent implements OnInit {
   events: Event[] = [];

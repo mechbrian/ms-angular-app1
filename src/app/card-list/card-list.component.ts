@@ -1,6 +1,6 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 
 export interface Item {
   title: string;
@@ -11,11 +11,11 @@ export interface Item {
 }
 
 @Component({
-  selector: 'app-card-list',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './card-list.component.html',
-  styleUrl: './card-list.component.css',
+    selector: 'app-card-list',
+    imports: [],
+    templateUrl: './card-list.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './card-list.component.css'
 })
 export class CardListComponent implements OnInit {
   @Input() items: Item[] = [];

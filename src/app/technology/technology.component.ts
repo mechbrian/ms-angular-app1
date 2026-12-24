@@ -1,11 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
-  selector: 'app-technology',
-  standalone: true,
-  imports: [],
-  templateUrl: './technology.component.html',
-  styleUrl: './technology.component.css'
+    selector: 'app-technology',
+    imports: [],
+    templateUrl: './technology.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './technology.component.css'
 })
 export class TechnologyComponent {
 

@@ -1,18 +1,21 @@
 <!-- carousel.component.html -->
 
 <div class="carousel-container">
-  <div
-    class="carousel-item"
-    *ngFor="let item of carouselItems; let i = index"
-    [class.active]="i === currentIndex"
-  >
-    <a [href]="item.link">
-      <img [src]="item.image" [alt]="item.altText || 'Carousel Image'" />
-      <div class="carousel-caption" *ngIf="item.text">
-        <h3>{{ item.text }}</h3>
-      </div>
-    </a>
-  </div>
+  @for (item of carouselItems; track item; let i = $index) {
+    <div
+      class="carousel-item"
+      [class.active]="i === currentIndex"
+      >
+      <a [href]="item.link">
+        <img [src]="item.image" [alt]="item.altText || 'Carousel Image'" />
+        @if (item.text) {
+          <div class="carousel-caption">
+            <h3>{{ item.text }}</h3>
+          </div>
+        }
+      </a>
+    </div>
+  }
 
   <!-- Navigation Controls -->
   <button class="nav-button prev" (click)="prevSlide()" aria-label="Previous Slide">&#10094;</button>

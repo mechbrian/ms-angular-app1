@@ -1,4 +1,4 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, ChangeDetectionStrategy } from '@angular/core';
 
 interface BannerContent{
   image:string;
@@ -6,11 +6,11 @@ interface BannerContent{
 }
 
 @Component({
-  selector: 'app-banner',
-  standalone: true,
-  imports: [],
-  templateUrl: './banner.component.html',
-  styleUrl: './banner.component.css'
+    selector: 'app-banner',
+    imports: [],
+    templateUrl: './banner.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './banner.component.css'
 })
 
 export class BannerComponent implements OnInit {

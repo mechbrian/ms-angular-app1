@@ -1,6 +1,6 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 
 export interface Product {
   id: string;
@@ -17,11 +17,11 @@ export interface ProductFeatures {
 }
 
 @Component({
-  selector: 'app-product',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './product.component.html',
-  styleUrls: ['./product.component.css']
+    selector: 'app-product',
+    imports: [],
+    templateUrl: './product.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ['./product.component.css']
 })
 
 export class ProductComponent implements OnInit {

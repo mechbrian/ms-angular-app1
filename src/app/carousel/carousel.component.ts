@@ -1,5 +1,5 @@
-import { Component, Input, OnInit, OnDestroy } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, Input, OnInit, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
+
 
 interface CarouselItem {
   image: string;
@@ -9,13 +9,11 @@ interface CarouselItem {
 }
 
 @Component({
-  selector: 'app-carousel',
-  standalone: true,
-  imports: [
-    CommonModule
-  ],
-  templateUrl: './carousel.component.html',
-  styleUrl: './carousel.component.css',
+    selector: 'app-carousel',
+    imports: [],
+    templateUrl: './carousel.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './carousel.component.css'
 })
 
 export class CarouselComponent implements OnInit, OnDestroy {

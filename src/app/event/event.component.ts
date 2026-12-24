@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { RouterModule, ActivatedRoute } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { EventService } from '../event.service';
@@ -14,11 +14,11 @@ export interface Event {
 }
 
 @Component({
-  selector: 'app-event',
-  standalone: true,
-  imports: [RouterModule, CommonModule],
-  templateUrl: './event.component.html',
-  styleUrl: './event.component.css'
+    selector: 'app-event',
+    imports: [RouterModule, CommonModule],
+    templateUrl: './event.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './event.component.css'
 })
 
 export class EventComponent implements OnInit {
