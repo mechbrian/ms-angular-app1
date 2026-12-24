@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 
 export interface Service {
   id: string;
@@ -16,7 +16,7 @@ export interface ServiceFeatures {
 
 @Component({
     selector: 'app-service',
-    imports: [CommonModule],
+    imports: [],
     templateUrl: './service.component.html',
     styleUrl: './service.component.css'
 })

@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 import { filter } from 'rxjs/operators';
 import { Router, NavigationEnd } from '@angular/router';
 
@@ -27,20 +27,19 @@ import { ProductComponent } from './product/product.component';
 @Component({
     selector: 'app-root',
     imports: [
-        RouterOutlet,
-        CommonModule,
-        NavbarComponent,
-        BannerComponent,
-        ProductInfoComponent,
-        TechnologyComponent,
-        SidebarComponent,
-        FooterComponent,
-        PersonalInfoComponent,
-        ServiceComponent,
-        HeaderComponent,
-        CarouselComponent,
-        ProductComponent,
-    ],
+    RouterOutlet,
+    NavbarComponent,
+    BannerComponent,
+    ProductInfoComponent,
+    TechnologyComponent,
+    SidebarComponent,
+    FooterComponent,
+    PersonalInfoComponent,
+    ServiceComponent,
+    HeaderComponent,
+    CarouselComponent,
+    ProductComponent
+],
     templateUrl: './app.component.html',
     styleUrl: './app.component.css'
 })

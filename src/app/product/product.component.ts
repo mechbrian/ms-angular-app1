@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 
 export interface Product {
   id: string;
@@ -18,7 +18,7 @@ export interface ProductFeatures {
 
 @Component({
     selector: 'app-product',
-    imports: [CommonModule],
+    imports: [],
     templateUrl: './product.component.html',
     styleUrls: ['./product.component.css']
 })

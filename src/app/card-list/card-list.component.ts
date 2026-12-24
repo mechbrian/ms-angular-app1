@@ -1,6 +1,6 @@
 import { Component, OnInit, Input } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 
 export interface Item {
   title: string;
@@ -12,7 +12,7 @@ export interface Item {
 
 @Component({
     selector: 'app-card-list',
-    imports: [CommonModule],
+    imports: [],
     templateUrl: './card-list.component.html',
     styleUrl: './card-list.component.css'
 })

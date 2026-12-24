@@ -1,5 +1,5 @@
 import { Component, Input, OnInit, OnDestroy } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 
 interface CarouselItem {
   image: string;
@@ -10,9 +10,7 @@ interface CarouselItem {
 
 @Component({
     selector: 'app-carousel',
-    imports: [
-        CommonModule
-    ],
+    imports: [],
     templateUrl: './carousel.component.html',
     styleUrl: './carousel.component.css'
 })
