@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { CarouselComponent } from '../carousel/carousel.component';
 import { BannerComponent } from '../banner/banner.component';
 import { CardListComponent } from '../card-list/card-list.component';
@@ -41,6 +41,7 @@ interface CardItem {
         RouterModule,
     ],
     templateUrl: './home.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './home.component.css'
 })
 export class HomeComponent implements OnInit {

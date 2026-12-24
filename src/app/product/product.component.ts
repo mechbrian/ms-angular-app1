@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 
 
@@ -20,6 +20,7 @@ export interface ProductFeatures {
     selector: 'app-product',
     imports: [],
     templateUrl: './product.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./product.component.css']
 })
 

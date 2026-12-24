@@ -1,4 +1,4 @@
-import { Component, OnInit, Input } from '@angular/core';
+import { Component, OnInit, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 
 
@@ -14,6 +14,7 @@ export interface Item {
     selector: 'app-card-list',
     imports: [],
     templateUrl: './card-list.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './card-list.component.css'
 })
 export class CardListComponent implements OnInit {

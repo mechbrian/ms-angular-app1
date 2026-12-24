@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ViewportScroller } from '@angular/common';
 import { RouterModule } from '@angular/router';
 import emailjs, { type EmailJSResponseStatus } from '@emailjs/browser';
@@ -7,6 +7,7 @@ import emailjs, { type EmailJSResponseStatus } from '@emailjs/browser';
     selector: 'app-header',
     imports: [RouterModule],
     templateUrl: './header.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './header.component.css'
 })
 export class HeaderComponent {

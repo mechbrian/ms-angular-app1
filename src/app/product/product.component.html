@@ -9,7 +9,7 @@
         <p>{{ product?.description }}</p>
       </div>
       <div class="product-image">
-        <img [src]="product?.imageUrl" [alt]="product?.name" />
+        <img [src]="$safeNavigationMigration(product?.imageUrl)" [alt]="$safeNavigationMigration(product?.name)" />
       </div>
     </div>
     <!-- 3rd Row: Feature Lists -->

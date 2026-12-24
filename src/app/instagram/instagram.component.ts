@@ -1,10 +1,11 @@
-import { Component, input, Input, OnInit } from '@angular/core';
+import { Component, input, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 
 @Component({
     selector: 'app-instagram',
     imports: [],
     templateUrl: './instagram.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './instagram.component.css'
 })
 export class InstagramComponent {

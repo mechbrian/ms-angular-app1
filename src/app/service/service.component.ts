@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 
 export interface Service {
@@ -18,6 +18,7 @@ export interface ServiceFeatures {
     selector: 'app-service',
     imports: [],
     templateUrl: './service.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './service.component.css'
 })
 export class ServiceComponent implements OnInit {

@@ -1,4 +1,4 @@
-import { Component, Input, OnInit, OnDestroy } from '@angular/core';
+import { Component, Input, OnInit, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 
 
 interface CarouselItem {
@@ -12,6 +12,7 @@ interface CarouselItem {
     selector: 'app-carousel',
     imports: [],
     templateUrl: './carousel.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './carousel.component.css'
 })
 
